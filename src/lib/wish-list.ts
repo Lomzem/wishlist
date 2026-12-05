@@ -3,9 +3,6 @@ import couchPillows from './assets/wish-images/couch-pillows.jpg?enhanced&w=192;
 import mushroomLamp from './assets/wish-images/mushroom-lamp.webp?enhanced&w=192;96';
 import sleepingPillow from './assets/wish-images/sleeping-pillow.webp?enhanced&w=192;96';
 
-const stockPhoto =
-	"The photo is just a stock image. It doesn't have to be this exact model or brand.";
-
 /** One thing Lawjay would like to receive. See GLOSSARY.md. */
 export type Wish = {
 	name: string;
@@ -24,14 +21,12 @@ export type Wish = {
 
 /** The Wish List, in display order. Edit this array to change the published page. */
 export const wishList: Wish[] = [
-	{ name: 'Couch pillows', image: couchPillows, note: stockPhoto },
+	{ name: 'Couch pillows', image: couchPillows },
 	{ name: 'House slippers' },
 	{
 		name: 'Cool looking lamp',
 		image: mushroomLamp,
-		note: `I think mushroom lamps look cool :)
-
-${stockPhoto}`
+		note: 'I think mushroom lamps look cool :)'
 	},
-	{ name: 'Quality sleeping pillow', image: sleepingPillow, note: stockPhoto }
+	{ name: 'Quality sleeping pillow', image: sleepingPillow }
 ];
