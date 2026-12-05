@@ -29,5 +29,6 @@ export const wishList: Wish[] = [
 		note: 'I think mushroom lamps look cool :)'
 	},
 	{ name: 'Quality sleeping pillow', image: sleepingPillow },
-	{ name: 'Chipotle or Amazon gift cards' }
+	{ name: 'Chipotle or Amazon gift cards' },
+	{ name: 'Decorations for my place' }
 ];
