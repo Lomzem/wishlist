@@ -1,6 +1,5 @@
 import type { Picture } from '@sveltejs/enhanced-img';
 import couchPillows from './assets/wish-images/couch-pillows.jpg?enhanced&w=192;96';
-import headphoneStand from './assets/wish-images/headphone-stand.jpg?enhanced&w=192;96';
 import mushroomLamp from './assets/wish-images/mushroom-lamp.webp?enhanced&w=192;96';
 import sleepingPillow from './assets/wish-images/sleeping-pillow.webp?enhanced&w=192;96';
 
@@ -26,7 +25,7 @@ export type Wish = {
 /** The Wish List, in display order. Edit this array to change the published page. */
 export const wishList: Wish[] = [
 	{ name: 'Couch pillows', image: couchPillows, note: stockPhoto },
-	{ name: 'Headphone stand', image: headphoneStand, note: stockPhoto },
+	{ name: 'House slippers' },
 	{
 		name: 'Cool looking lamp',
 		image: mushroomLamp,
